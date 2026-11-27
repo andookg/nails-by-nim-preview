@@ -1,0 +1,98 @@
+{
+  "slug": "nails-by-nim",
+  "name": "Nails by Nim",
+  "shortName": "Nim",
+  "displayBrand": "Nails by Nim",
+  "tagline": "clean sets, tiny details.",
+  "heroLabel": "1:1 Gel-X nail tech \u00b7 Chestermere",
+  "heroEm": "gel-x",
+  "heroLine": "chestermere \u00b7 yyc",
+  "intro": "1:1 Gel-X nail tech in Chestermere, Calgary. Crisp white French tips with tiny hand-drawn dots and bows, cat-eye and fall sets, press-ons, cuticle work and toes. Christmas sets are back. DM to book, and please read the policies before booking!",
+  "city": "Chestermere, Alberta",
+  "address": "Chestermere / Calgary, Alberta \u00b7 [studio address shared on booking]",
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chestermere+Alberta",
+  "phone": "",
+  "email": "",
+  "bookingUrl": "https://ig.me/m/nailsbynim_yyc",
+  "instagram": "https://www.instagram.com/nailsbynim_yyc/",
+  "instagramHandle": "@nailsbynim_yyc",
+  "hours": [
+    [
+      "Mon",
+      "[hours to confirm]"
+    ],
+    [
+      "Tue",
+      "[hours to confirm]"
+    ],
+    [
+      "Wed",
+      "[hours to confirm]"
+    ],
+    [
+      "Thu",
+      "[hours to confirm]"
+    ],
+    [
+      "Fri",
+      "[hours to confirm]"
+    ],
+    [
+      "Sat",
+      "[hours to confirm]"
+    ],
+    [
+      "Sun",
+      "[hours to confirm]"
+    ]
+  ],
+  "hoursNote": "1:1 appointments only. DM @nailsbynim_yyc to book. Please read the policies before booking!",
+  "services": [
+    {
+      "name": "Gel-X full sets",
+      "desc": "Her signature: short, clean shapes with crisp French tips and tiny white details.",
+      "price": "[price]"
+    },
+    {
+      "name": "Custom nail art",
+      "desc": "French tips, cat-eye, florals, bows and seasonal designs, drawn by hand.",
+      "price": "[price]"
+    },
+    {
+      "name": "Christmas sets",
+      "desc": "Christmas sets are back! Deep reds, blacks and festive details.",
+      "price": "[price]"
+    },
+    {
+      "name": "Press-ons",
+      "desc": "Custom press-on sets made to order.",
+      "price": "[price]"
+    },
+    {
+      "name": "Cuticle work",
+      "desc": "Careful cuticle prep for a clean, long-lasting finish.",
+      "price": "[price]"
+    },
+    {
+      "name": "Toes",
+      "desc": "Matching toe sets to finish the look.",
+      "price": "[price]"
+    }
+  ],
+  "special": {
+    "label": "Holiday sets",
+    "title": "Christmas sets are back!!",
+    "desc": "Holiday Gel-X sets are booking now. See the PROMO highlight on Instagram and DM to lock your spot.",
+    "price": "[promo details, to confirm]",
+    "dates": "[offer dates, to confirm]",
+    "cta": "DM to book"
+  },
+  "about": "Nim is a solo Gel-X nail tech doing 1:1 appointments in Chestermere, Calgary. Her work is clean, minimal and feminine: nude and pink bases, thick crisp white French tips, and the tiny hand-drawn dots, bows and florals that make each set hers. She also does press-ons, cuticle work and toes. Booking is by DM.",
+  "aboutHeading": "gel-x \u00b7 chestermere yyc",
+  "reviewsNote": "[Client reviews: to be added with permission]",
+  "accent": "#b77f86",
+  "maker": {
+    "name": "ShapedSI",
+    "url": "https://shapedsi.ca"
+  }
+}
